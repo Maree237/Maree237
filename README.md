@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/TON_PSEUDO_GITHUB"><img src="https://readme-typing-svg.herokuapp.com/?lines=Data%20Scientist%20%26%20ML%20Engineer;Kaggle%20Expert;Maths%20%26%20Statistics;Machine%20Learning%3A%20Scikit-learn%2C%20XGBoost;Deep%20Learning%3A%20PyTorch%2C%20TensorFlow;Computer%20Vision%3A%20CNN;LLM%20Fine-Tuning%3A%20Gemma%2C%20Hugging%20Face;Data%20Engineering%3A%20Airflow%2C%20SQL;Cloud%3A%20Huawei%20ECS%2C%20EVS%2C%20OBS;Time%20Series%3A%20ARIMA%2C%20Prophet;Building%20an%20LLM%20for%20African%20Stories;Tech%20Trainer%20%26%20Speaker&font=Pacifico&center=true&width=800&height=120&color=3366ff&vCenter=true&size=28" alt="Typing SVG"></a>
+  <a href="https://github.com/maree237"><img src="https://readme-typing-svg.herokuapp.com/?lines=Data%20Scientist%20%26%20ML%20Engineer;Kaggle%20Expert;Maths%20%26%20Statistics;Machine%20Learning%3A%20Scikit-learn%2C%20XGBoost;Deep%20Learning%3A%20PyTorch%2C%20TensorFlow;Computer%20Vision%3A%20CNN;LLM%20Fine-Tuning%3A%20Gemma%2C%20Hugging%20Face;Data%20Engineering%3A%20Airflow%2C%20SQL;Cloud%3A%20Huawei%20ECS%2C%20EVS%2C%20OBS;Time%20Series%3A%20ARIMA%2C%20Prophet;Building%20an%20LLM%20for%20African%20Stories;Tech%20Trainer%20%26%20Speaker&font=Pacifico&center=true&width=800&height=120&color=3366ff&vCenter=true&size=28" alt="Typing SVG"></a>
 </p>
 
 <p align="center">
