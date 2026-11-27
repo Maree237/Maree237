@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/Edmond22-prog"><img src="https://readme-typing-svg.herokuapp.com/?lines=AI%20Engineer;Backend%20Engineer;Django,%20DRF,%20FastAPI;Python%20Instructor;Leader;Freelancer;Otaku%20and%20Gamer;Python%20Lover&font=Pacifico&center=true&width=650&height=120&color=3366ff&vCenter=true&size=45%22"></a>
+  <a href="https://github.com/Maree237"><img src="https://readme-typing-svg.herokuapp.com/?lines=AI%20Engineer;Backend%20Engineer;Django,%20DRF,%20FastAPI;Python%20Instructor;Leader;Freelancer;Otaku%20and%20Gamer;Python%20Lover&font=Pacifico&center=true&width=650&height=120&color=3366ff&vCenter=true&size=45%22"></a>
 </p>
 
 <p align="center">
@@ -7,28 +7,28 @@
     <h2 align="center"><i>You can reach me on: </i></h2>
 </p>
 <p align="center">
-  <a href="https://www.linkedin.com/in/edmondmakolle/">
-    <img src="https://www.vectorlogo.zone/logos/linkedin/linkedin-icon.svg" alt="Edmond Ghislain Makolle LinkedIn Profile" height="30" width="30">
+  <a href="https://www.linkedin.com/in/marie-victoire-ipouk-a11633300/">
+    <img src="https://www.vectorlogo.zone/logos/linkedin/linkedin-icon.svg" alt="Marie Victoire Ipouk LinkedIn Profile" height="30" width="30">
   </a>&nbsp;&nbsp;
-  <a href="https://x.com/EdmondMakolle">
-    <img src="https://cdn.worldvectorlogo.com/logos/x-2.svg" alt="Edmond Ghislain Makolle Twitter Profile" height="30" width="30">
+  <a href="https://x.com/MarieIpk">
+    <img src="https://cdn.worldvectorlogo.com/logos/x-2.svg" alt="Marie Victoire Ipouk Twitter Profile" height="30" width="30">
   </a>&nbsp;&nbsp;
-  <a href="https://edmondmakolle.medium.com/">
-    <img src="https://cdn.worldvectorlogo.com/logos/medium-4.svg" alt="Edmond Ghislain Makolle Medium Profile" height="30" width="30">
+  <a href="https://medium.com/@maree237">
+    <img src="https://cdn.worldvectorlogo.com/logos/medium-4.svg" alt="Marie Victoire Ipouk Medium Profile" height="30" width="30">
   </a>
 </p>
 <p align='center'>
-  <a href="https://t.me/EdmondMakolle">
+  <a href="https://t.me/maree_237">
     <img src="https://img.shields.io/badge/telegram-%230077B5.svg?&style=for-the-badge&logo=telegram&logoColor=white" />
   </a>&nbsp;&nbsp;
-  <a href="mailto:edghimakoll@gmail.com">
+  <a href="mailto:ipoukmarievictoire1@gmail.com">
     <img src="https://img.shields.io/badge/email me-%231DA1F3.svg?&style=for-the-badge&logo=gmail&logoColor=white" />
   </a>&nbsp;&nbsp;
 </p>
 
 <h3 align="left">Profile Views</h3>
 <p align="left">
-    <img src="https://komarev.com/ghpvc/?username=Edmond22-prog&label=Profile%20views&color=3366ff&style=flat" alt="Edmond22-prog"/> 
+    <img src="https://komarev.com/ghpvc/?username=Maree237&label=Profile%20views&color=3366ff&style=flat" alt="Maree237"/> 
 </p>
 
 <h3 align="left">Technologies</h3>
@@ -38,6 +38,6 @@
 
 <h3>Statistical Data</h3>
 
-[![Edghi's GitHub stats](https://github-readme-stats.vercel.app/api?username=Edmond22-prog&count_private=true&show_icons=true&theme=gotham)](https://github.com/Edmond22-prog/github-readme-stats)
+[![Edghi's GitHub stats](https://github-readme-stats.vercel.app/api?username=Maree237&count_private=true&show_icons=true&theme=gotham)](https://github.com/Maree237/github-readme-stats)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Edmond22-prog&theme=gotham&layout=compact)](https://github.com/Edmond22-prog/github-readme-stats)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Maree237&theme=gotham&layout=compact)](https://github.com/Maree237/github-readme-stats)
